@@ -1,0 +1,14 @@
+eclipse.preferences.version=1
+org.springframework.ide.eclipse.boot.wizard.PopularityTracker.cloud-resilience4j=1
+org.springframework.ide.eclipse.boot.wizard.PopularityTracker.web=3
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.artifactId=a-service-load-balancer
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.bootVersion=4.0.6
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.groupId=com.cognizant.demo
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.javaVersion=21
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.language=java
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.name=a-service-load-balancer
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.packageName=com.cognizant.demo
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.packaging=jar
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.type=MAVEN
+org.springframework.ide.eclipse.boot.wizard.PreferredSelections.version=1.1.0
+org.springframework.ide.eclipse.boot.wizard.initializr.url=https\://start.spring.io\n

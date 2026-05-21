@@ -1,0 +1,42 @@
+package com.cognizant.demo.controller;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.client.RestTemplate;
+
+import io.github.resilience4j.circuitbreaker.annotation.CircuitBreaker;
+
+@RestController
+public class CircuitBreakerController {
+	
+//	private final RestTemplate rt= new RestTemplate();
+//	private final CircuitBreakerFactory<?,?> CircuitBreakerFactory;
+//	
+//	public CircuitBreakerController(CircuitBreakerFactory<?,?> CircuitBreakerFactory) {
+//		this.CircuitBreakerFactory = CircuitBreakerFactory;
+//	}
+//	
+//	@GetMapping
+//	public String home() {
+//		return CircuitBreakerFactory.create("myservice")
+//				.run(()->rt.getForObject("http://localhost:8081", String.class)
+//						, Throwable -> fallbackResponse(Throwable));
+//		
+//	}
+//	
+//	public String fallbackResponse(Throwable ex) {
+//		return "Fallback Method";
+//	}
+
+	private final RestTemplate restTemplate = new RestTemplate();
+
+    @GetMapping("/home")
+    @CircuitBreaker(name = "myservice", fallbackMethod = "fallbackResponse")
+    public String home() {
+        return restTemplate.getForObject("http://localhost:8081", String.class);
+    }
+
+    public String fallbackResponse(Throwable ex) {
+        return "Fallback Method";
+    }	
+}

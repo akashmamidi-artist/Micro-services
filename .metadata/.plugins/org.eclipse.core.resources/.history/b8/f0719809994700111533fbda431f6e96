@@ -1,0 +1,15 @@
+package com.cognizant.demo.controller;
+
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class MyController {
+	@Value("${sever.port}")
+	private String port;
+	
+	public String home() {
+		return "Hello, this is running from"+port;
+	}
+
+}
